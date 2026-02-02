@@ -1,0 +1,8 @@
+langchain
+faiss-cpu
+sentence-transformers
+pypdf
+transformers
+torch
+streamlit
+python-telegram-bot==20.3
